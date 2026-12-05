@@ -89,3 +89,14 @@ describe('lexique', () => {
     expect(screen.queryByText('berapa')).toBeNull()
   })
 })
+
+describe('lexique d’une langue écrite dans un autre alphabet', () => {
+  it('donne la prononciation des exemples, et pas seulement du mot', async () => {
+    const user = userEvent.setup()
+    render(<Lexicon course={courseById('lo')!} onBack={() => {}} />)
+    await user.type(screen.getByRole('textbox'), "l'addition")
+    await user.click(screen.getByText('ເກັບເງິນ'))
+    // « ເກັບເງິນ ແດ່ » : l'addition, s'il vous plaît.
+    expect(screen.getByText('kèp ngeune dè')).toBeTruthy()
+  })
+})
