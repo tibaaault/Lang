@@ -84,7 +84,7 @@ describe.each(
         expect(index.roman('ผม ชื่อ Thibault ครับ')).toBe('phom chue Thibault khrap')
       }
       if (course.id === 'lo') {
-        expect(index.roman('ຂ້ອຍ ຊື່ Thibault')).toBe('khoy sue Thibault')
+        expect(index.roman('ຂ້ອຍ ຊື່ Thibault')).toBe('khoï seu Thibault')
       }
     })
 

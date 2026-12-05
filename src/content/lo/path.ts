@@ -33,9 +33,9 @@ const units: UnitSource[] = [
     title: 'Premiers mots',
     subtitle: 'Saluer, remercier, se présenter',
     tips: [
-      "La prononciation est notée en lettres latines sous chaque mot. « kh », « th », « ph » sont un k, un t, un p soufflés — jamais « f » ni le « th » anglais. « j » se dit presque « dj », « ny » comme « gn », et une voyelle doublée est longue.",
+      "Sous chaque mot, la prononciation est notée à la française, comme on la lirait en français : « tch » comme dans « tchèque », « gn » comme dans « agneau », « ou » comme dans « fou », « eu » comme dans « peur ». Seules exceptions : « kh », « th », « ph » sont un k, un t, un p suivis d'un petit souffle — « ph » ne se dit jamais « f » — et « ng » en début de mot est le son final de « parking ».",
       "Le lao a six tons : le même son dit plus haut, plus bas, montant ou descendant change de mot. La notation latine ne les montre pas : écoutez si votre téléphone a une voix lao, et imitez les gens autour de vous.",
-      "Pour être poli, on ajoute « ເຈົ້າ » (jao) en fin de phrase : « ສະບາຍດີ ເຈົ້າ ». Seul, « ເຈົ້າ » sert aussi de « oui » poli. Contrairement au thaï, il est le même pour un homme et une femme.",
+      "Pour être poli, on ajoute « ເຈົ້າ » (tchao) en fin de phrase : « ສະບາຍດີ ເຈົ້າ ». Seul, « ເຈົ້າ » sert aussi de « oui » poli. Contrairement au thaï, il est le même pour un homme et une femme.",
       "Pas de conjugaison, pas de pluriel, pas d'article. Une question fermée se forme en ajoutant « ບໍ » (bo) à la fin.",
       "On salue en joignant les mains devant la poitrine (le « nop »), tête légèrement inclinée, surtout face à une personne plus âgée.",
     ],
@@ -43,12 +43,12 @@ const units: UnitSource[] = [
       {
         title: 'Bonjour, merci',
         words: [
-          t('ສະບາຍດີ', 'sabaidi', 'bonjour ; aller bien', "Sert à l'arrivée comme au départ, à toute heure. Veut aussi dire « aller bien »."),
-          t('ຂອບໃຈ', 'khop jai', 'merci'),
-          t('ຂໍໂທດ', 'kho thot', 'pardon, excusez-moi'),
-          t('ແມ່ນ', 'maen', "oui, c'est ça"),
+          t('ສະບາຍດີ', 'sa-baï-di', 'bonjour ; aller bien', "Sert à l'arrivée comme au départ, à toute heure. Veut aussi dire « aller bien »."),
+          t('ຂອບໃຈ', 'khop tchaï', 'merci'),
+          t('ຂໍໂທດ', 'khò thôt', 'pardon, excusez-moi'),
+          t('ແມ່ນ', 'mèn', "oui, c'est ça"),
           t('ບໍ່', 'bo', 'non ; ne… pas', "Se place devant le verbe ou l'adjectif. Ton descendant : ne pas confondre avec « ບໍ », la marque de question."),
-          t('ຫຼາຍ', 'lai', 'beaucoup, très', "Après le mot qu'il renforce : « ຂອບໃຈ ຫຼາຍ » = merci beaucoup."),
+          t('ຫຼາຍ', 'laï', 'beaucoup, très', "Après le mot qu'il renforce : « ຂອບໃຈ ຫຼາຍ » = merci beaucoup."),
         ],
         phrases: [
           ['ຂອບໃຈ ຫຼາຍ', 'Merci beaucoup.'],
@@ -61,10 +61,10 @@ const units: UnitSource[] = [
       {
         title: 'Moi et vous',
         words: [
-          t('ຂ້ອຍ', 'khoy', 'je, moi'),
-          t('ເຈົ້າ', 'jao', 'vous ; oui (poli)', 'En fin de phrase, rend tout plus poli : « ຂອບໃຈ ເຈົ້າ ».'),
-          t('ຊື່', 'sue', "s'appeler ; nom"),
-          t('ຫຍັງ', 'nyang', 'quoi'),
+          t('ຂ້ອຍ', 'khoï', 'je, moi'),
+          t('ເຈົ້າ', 'tchao', 'vous ; oui (poli)', 'En fin de phrase, rend tout plus poli : « ຂອບໃຈ ເຈົ້າ ».'),
+          t('ຊື່', 'seu', "s'appeler ; nom"),
+          t('ຫຍັງ', 'gnang', 'quoi'),
           t('ບໍ', 'bo', '(marque de question)', "En fin de phrase. Même notation latine que « ບໍ່ » (non), mais un ton montant."),
         ],
         phrases: [
@@ -79,13 +79,13 @@ const units: UnitSource[] = [
       {
         title: "D'où venez-vous ?",
         words: [
-          t('ມາ', 'maa', 'venir'),
-          t('ຈາກ', 'jak', 'de (provenance)'),
-          t('ໃສ', 'sai', 'où'),
-          t('ຝຣັ່ງ', 'falang', 'France ; Français ; étranger', "Désigne aussi, plus largement, tout Occidental : vous l'entendrez souvent à votre sujet, sans rien de vexant."),
-          t('ຄົນ', 'khon', 'personne'),
+          t('ມາ', 'ma', 'venir'),
+          t('ຈາກ', 'tchak', 'de (provenance)'),
+          t('ໃສ', 'saï', 'où'),
+          t('ຝຣັ່ງ', 'fa-lang', 'France ; Français ; étranger', "Désigne aussi, plus largement, tout Occidental : vous l'entendrez souvent à votre sujet, sans rien de vexant."),
+          t('ຄົນ', 'khone', 'personne'),
           t('ລາວ', 'lao', 'lao, laotien ; il, elle', 'Le même mot veut dire « il » ou « elle » : le contexte tranche.'),
-          t('ເປັນ', 'pen', 'être'),
+          t('ເປັນ', 'pène', 'être'),
         ],
         phrases: [
           ['ເຈົ້າ ມາ ຈາກ ໃສ', "D'où venez-vous ?"],
@@ -99,13 +99,13 @@ const units: UnitSource[] = [
       {
         title: 'Se comprendre',
         words: [
-          t('ບໍ່ເປັນຫຍັງ', 'bo pen nyang', "de rien ; pas grave", "Littéralement « ce n'est rien » : répond à un merci comme à une excuse. On l'entend partout."),
-          t('ເຂົ້າໃຈ', 'khao jai', 'comprendre'),
+          t('ບໍ່ເປັນຫຍັງ', 'bo pène gnang', "de rien ; pas grave", "Littéralement « ce n'est rien » : répond à un merci comme à une excuse. On l'entend partout."),
+          t('ເຂົ້າໃຈ', 'khao tchaï', 'comprendre'),
           t('ເວົ້າ', 'vao', 'parler'),
-          t('ພາສາ', 'phasa', 'langue'),
-          t('ໜ້ອຍໜຶ່ງ', 'noy nueng', 'un peu'),
+          t('ພາສາ', 'pha-sa', 'langue'),
+          t('ໜ້ອຍໜຶ່ງ', 'noï neung', 'un peu'),
           t('ຊ້າໆ', 'sa sa', 'lentement', 'Le signe « ໆ » double le mot qui précède.'),
-          t('ແດ່', 'dae', "s'il vous plaît (adoucit une demande)", 'En fin de phrase.'),
+          t('ແດ່', 'dè', "s'il vous plaît (adoucit une demande)", 'En fin de phrase.'),
         ],
         phrases: [
           ['ບໍ່ເປັນຫຍັງ ຂອບໃຈ', "Ce n'est rien, merci."],
@@ -123,8 +123,8 @@ const units: UnitSource[] = [
     title: 'Les nombres',
     subtitle: 'Compter, lire un prix en kips',
     tips: [
-      "Les dizaines s'enchaînent comme en français : 30 = ສາມ ສິບ (trois dix), 50 = ຫ້າ ສິບ. Exception : 20 se dit « ຊາວ » (xao).",
-      "Après une dizaine, « un » devient « ເອັດ » (et) : 11 = ສິບເອັດ, 21 = ຊາວເອັດ.",
+      "Les dizaines s'enchaînent comme en français : 30 = ສາມ ສິບ (trois dix), 50 = ຫ້າ ສິບ. Exception : 20 se dit « ຊາວ » (sao).",
+      "Après une dizaine, « un » devient « ເອັດ » (ète) : 11 = ສິບເອັດ, 21 = ຊາວເອັດ.",
       "Les prix sont en milliers de kips, et 10 000 se dit « ສິບ ພັນ » (dix mille) : 50 000 = ຫ້າ ສິບ ພັນ. Les vendeurs abrègent souvent : « ຫ້າສິບ » pour 50 000.",
       "Dans le doute, montrez votre téléphone avec la calculatrice : c'est l'usage sur tous les marchés.",
     ],
@@ -132,8 +132,8 @@ const units: UnitSource[] = [
       {
         title: 'De 1 à 5',
         words: [
-          t('ໜຶ່ງ', 'nueng', 'un'),
-          t('ສອງ', 'song', 'deux'),
+          t('ໜຶ່ງ', 'neung', 'un'),
+          t('ສອງ', 'sòng', 'deux'),
           t('ສາມ', 'sam', 'trois'),
           t('ສີ່', 'si', 'quatre'),
           t('ຫ້າ', 'ha', 'cinq'),
@@ -150,8 +150,8 @@ const units: UnitSource[] = [
         title: 'De 6 à 10',
         words: [
           t('ຫົກ', 'hok', 'six'),
-          t('ເຈັດ', 'jet', 'sept'),
-          t('ແປດ', 'paet', 'huit'),
+          t('ເຈັດ', 'tchèt', 'sept'),
+          t('ແປດ', 'pèt', 'huit'),
           t('ເກົ້າ', 'kao', 'neuf'),
           t('ສິບ', 'sip', 'dix'),
         ],
@@ -166,12 +166,12 @@ const units: UnitSource[] = [
       {
         title: 'Les prix',
         words: [
-          t('ຊາວ', 'xao', 'vingt'),
-          t('ຮ້ອຍ', 'hoy', 'cent'),
-          t('ພັນ', 'phan', 'mille'),
+          t('ຊາວ', 'sao', 'vingt'),
+          t('ຮ້ອຍ', 'hoï', 'cent'),
+          t('ພັນ', 'phane', 'mille'),
           t('ກີບ', 'kip', 'kip (la monnaie)'),
-          t('ເທົ່າໃດ', 'thao dai', 'combien'),
-          t('ລາຄາ', 'laakha', 'prix'),
+          t('ເທົ່າໃດ', 'thao daï', 'combien'),
+          t('ລາຄາ', 'la-kha', 'prix'),
         ],
         phrases: [
           ['ລາຄາ ເທົ່າໃດ', 'Quel est le prix ?'],
@@ -190,21 +190,21 @@ const units: UnitSource[] = [
     title: 'Manger et boire',
     subtitle: 'Commander, doser le piment, payer',
     tips: [
-      "Pour commander : « ເອົາ… » (ao, je prends) ou, plus poli, « ຂໍ… » (kho, je voudrais). Ajoutez « ແດ່ » à la fin pour adoucir.",
+      "Pour commander : « ເອົາ… » (ao, je prends) ou, plus poli, « ຂໍ… » (khò, je voudrais). Ajoutez « ແດ່ » à la fin pour adoucir.",
       "Le riz gluant (ເຂົ້າໜຽວ) se mange avec les doigts, en petite boule qu'on trempe dans les plats. Le « ລາບ » (laap), salade de viande hachée aux herbes, est le plat national.",
       "Le piment se négocie : « ບໍ່ ເຜັດ » = pas épicé, « ເຜັດ ໜ້ອຍໜຶ່ງ » = un peu épicé. « Pas épicé » reste souvent relevé.",
-      "Pour l'addition : « ເກັບເງິນ ແດ່ » (kep ngoen dae), littéralement « encaissez, s'il vous plaît ».",
+      "Pour l'addition : « ເກັບເງິນ ແດ່ » (kèp ngeune dè), littéralement « encaissez, s'il vous plaît ».",
     ],
     lessons: [
       {
         title: "J'ai faim",
         words: [
-          t('ກິນ', 'kin', 'manger'),
-          t('ດື່ມ', 'duem', 'boire'),
+          t('ກິນ', 'kine', 'manger'),
+          t('ດື່ມ', 'deum', 'boire'),
           t('ຢາກ', 'yak', 'vouloir, avoir envie de'),
           t('ເຂົ້າ', 'khao', 'riz ; repas', '« ກິນ ເຂົ້າ » veut dire prendre un repas.'),
           t('ນ້ຳ', 'nam', 'eau'),
-          t('ແຊບ', 'saep', 'bon, délicieux'),
+          t('ແຊບ', 'sèp', 'bon, délicieux'),
         ],
         phrases: [
           ['ຂ້ອຍ ຢາກ ກິນ ເຂົ້າ', 'Je veux manger.'],
@@ -219,12 +219,12 @@ const units: UnitSource[] = [
         title: 'Commander',
         words: [
           t('ເອົາ', 'ao', 'prendre (pour commander)'),
-          t('ຂໍ', 'kho', 'je voudrais ; demander'),
-          t('ເຜັດ', 'phet', 'épicé, piquant'),
+          t('ຂໍ', 'khò', 'je voudrais ; demander'),
+          t('ເຜັດ', 'phèt', 'épicé, piquant'),
           t('ເຂົ້າໜຽວ', 'khao niao', 'riz gluant'),
-          t('ໄກ່', 'kai', 'poulet'),
-          t('ໝູ', 'mu', 'porc'),
-          t('ລາບ', 'laap', 'laap (salade de viande hachée)'),
+          t('ໄກ່', 'kaï', 'poulet'),
+          t('ໝູ', 'mou', 'porc'),
+          t('ລາບ', 'lap', 'laap (salade de viande hachée)'),
         ],
         phrases: [
           ['ເອົາ ລາບ ໄກ່', 'Je prends un laap au poulet.'],
@@ -240,11 +240,11 @@ const units: UnitSource[] = [
         title: "Boire, et l'addition",
         words: [
           t('ເບຍລາວ', 'bia lao', 'Beerlao (la bière nationale)'),
-          t('ກາເຟ', 'kafe', 'café', 'Le café lao, du plateau des Bolovens, se boit souvent glacé avec du lait concentré.'),
-          t('ເຢັນ', 'yen', 'froid, glacé'),
-          t('ຮ້ອນ', 'hon', 'chaud'),
-          t('ນ້ຳກ້ອນ', 'nam kon', 'glaçons'),
-          t('ເກັບເງິນ', 'kep ngoen', "l'addition"),
+          t('ກາເຟ', 'ka-fé', 'café', 'Le café lao, du plateau des Bolovens, se boit souvent glacé avec du lait concentré.'),
+          t('ເຢັນ', 'yène', 'froid, glacé'),
+          t('ຮ້ອນ', 'hone', 'chaud'),
+          t('ນ້ຳກ້ອນ', 'nam kone', 'glaçons'),
+          t('ເກັບເງິນ', 'kèp ngeune', "l'addition"),
         ],
         phrases: [
           ['ຂໍ ເບຍລາວ ແດ່', "Une Beerlao, s'il vous plaît."],
@@ -263,18 +263,18 @@ const units: UnitSource[] = [
     subtitle: 'Demander le prix, marchander avec le sourire',
     tips: [
       "Sur les marchés, on marchande poliment et en souriant : « ແພງ ຫຼາຍ » (c'est très cher), puis « ຫຼຸດ ໄດ້ ບໍ » (vous pouvez baisser ?). Moins âprement qu'en Thaïlande ou au Vietnam.",
-      "« ໄດ້ » (dai) après un verbe veut dire « pouvoir » ; « … ໄດ້ ບໍ » demande si c'est possible.",
+      "« ໄດ້ » (daï) après un verbe veut dire « pouvoir » ; « … ໄດ້ ບໍ » demande si c'est possible.",
     ],
     lessons: [
       {
         title: "C'est combien ?",
         words: [
-          t('ອັນນີ້', 'an ni', 'ceci, ça'),
-          t('ຊື້', 'xue', 'acheter'),
-          t('ແພງ', 'phaeng', 'cher'),
-          t('ຖືກ', 'thuek', 'bon marché, pas cher'),
-          t('ຫຼຸດ', 'lut', 'baisser (un prix)'),
-          t('ໄດ້', 'dai', 'pouvoir'),
+          t('ອັນນີ້', 'ane ni', 'ceci, ça'),
+          t('ຊື້', 'seu', 'acheter'),
+          t('ແພງ', 'phèng', 'cher'),
+          t('ຖືກ', 'theuk', 'bon marché, pas cher'),
+          t('ຫຼຸດ', 'lout', 'baisser (un prix)'),
+          t('ໄດ້', 'daï', 'pouvoir'),
         ],
         phrases: [
           ['ອັນນີ້ ເທົ່າໃດ', 'Ça coûte combien ?'],
