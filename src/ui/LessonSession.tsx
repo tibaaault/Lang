@@ -59,6 +59,7 @@ interface StepResult {
 const LANG_NAME: Record<string, string> = {
   vi: 'vietnamien',
   th: 'thaï',
+  lo: 'lao',
   en: 'anglais',
 }
 

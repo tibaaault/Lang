@@ -10,6 +10,9 @@ synchronisation.
 - **Comprendre, pas seulement dire** (vietnamien) : cinq dialogues à écouter
   avant d'en voir le texte, les prix à reconnaître à l'oreille, une leçon pour
   marchander, et deux leçons d'entraînement aux tons.
+- **Lao** : un kit de séjour en 11 leçons — saluer, remercier, se faire
+  comprendre, compter en kips, commander, marchander — avec la prononciation
+  en lettres latines sous chaque mot.
 - **Thaï** : le même parcours, en 20 leçons (125 mots), avec la prononciation
   en lettres latines sous chaque mot thaï.
 - **Phrases utiles** : toutes les phrases d'un parcours, par situation, à
