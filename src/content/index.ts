@@ -43,6 +43,7 @@ import geoAmeriqueSud from './geo/amerique-sud.json'
 import geoOceanie from './geo/oceanie.json'
 import { vietnamese } from './vi/path'
 import { thai } from './th/path'
+import { lao } from './lo/path'
 import { englishFluency } from './en/fluency'
 import { steps, STEPS_PROPER_NOUNS } from './en/steps'
 import { buildPathUnits } from './path'
@@ -165,6 +166,7 @@ const capitals: Course = asPath({
 // ouvre par défaut.
 export const courses: Course[] = [
   vietnamese,
+  lao,
   thai,
   englishFluency,
   english,

@@ -4,7 +4,7 @@
 // donc rien à faire dans une base de données. Supabase ne stocke que la
 // progression personnelle.
 
-export type LangCode = 'en' | 'ja' | 'vi' | 'th' | 'id' | 'ar' | 'fr'
+export type LangCode = 'en' | 'ja' | 'vi' | 'th' | 'lo' | 'id' | 'ar' | 'fr'
 
 export type Pos = 'verb' | 'noun' | 'adj' | 'adv' | 'phrase' | 'expr'
 
