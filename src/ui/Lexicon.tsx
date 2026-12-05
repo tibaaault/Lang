@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import type { Course, Lexeme } from '../types'
 import { MASTERED_STABILITY_DAYS } from '../engine/fsrs'
 import { normalize } from '../engine/grade'
+import { indexPath } from '../engine/lesson'
 import { cardKey, useProgress } from '../store/progress'
 import { canSpeak, speak } from '../audio'
 import { Card, Screen, SpeakButton } from './components'
@@ -36,6 +37,12 @@ export function Lexicon({
   // Les leçons d'abord, puis le vocabulaire à consulter seulement.
   const allUnits = useMemo(
     () => [...course.units, ...(course.extras ?? [])],
+    [course],
+  )
+  // Langue écrite dans un autre alphabet : la prononciation de chaque
+  // exemple se reconstitue mot à mot, sans quoi la phrase reste illisible.
+  const romanOf = useMemo(
+    () => (course.romanized ? indexPath(course).roman : () => undefined),
     [course],
   )
   const audible = !course.silent && canSpeak(course.voice)
@@ -161,8 +168,10 @@ export function Lexicon({
                             className="border-l-2 border-line pl-3"
                           >
                             <p className="font-serif">{ex.text}</p>
-                            {ex.roman && (
-                              <p className="text-xs text-muted">{ex.roman}</p>
+                            {(ex.roman ?? romanOf(ex.text)) && (
+                              <p className="text-sm text-muted">
+                                {ex.roman ?? romanOf(ex.text)}
+                              </p>
                             )}
                             <p className="mt-0.5 text-sm text-muted">{ex.fr}</p>
                           </div>

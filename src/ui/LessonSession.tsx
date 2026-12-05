@@ -1446,6 +1446,11 @@ function Summary({
                     <span className="font-serif text-lg">
                       {w.emoji && <span aria-hidden>{w.emoji} </span>}
                       {w.term}
+                      {w.roman && (
+                        <span className="block font-sans text-xs text-muted">
+                          {w.roman}
+                        </span>
+                      )}
                     </span>
                     <span className="text-right text-sm text-muted">
                       {w.gloss}
