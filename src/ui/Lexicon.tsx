@@ -4,7 +4,7 @@ import { MASTERED_STABILITY_DAYS } from '../engine/fsrs'
 import { normalize } from '../engine/grade'
 import { indexPath } from '../engine/lesson'
 import { cardKey, useProgress } from '../store/progress'
-import { canSpeak, speak } from '../audio'
+import { mayListen, speak } from '../audio'
 import { Card, Screen, SpeakButton } from './components'
 
 type State = 'new' | 'learning' | 'mastered'
@@ -45,7 +45,11 @@ export function Lexicon({
     () => (course.romanized ? indexPath(course).roman : () => undefined),
     [course],
   )
-  const audible = !course.silent && canSpeak(course.voice)
+  // La liste des voix arrive tard sur iOS : on ne masque l'écoute que si
+  // l'on sait qu'aucune voix ne convient.
+  const audible = !course.silent && mayListen(course.voice)
+  const say = (text: string) =>
+    speak(course.romanized ? text.replace(/\s+/g, '') : text, course.voice)
 
   const stateOf = (lex: Lexeme): State => {
     const card = progress.cards[cardKey(course.id, lex.id)]
@@ -163,9 +167,12 @@ export function Lexicon({
                           </p>
                         )}
                         {lex.examples?.map((ex) => (
-                          <div
+                          <button
                             key={ex.text}
-                            className="border-l-2 border-line pl-3"
+                            onClick={() => audible && say(ex.text)}
+                            disabled={!audible}
+                            aria-label={audible ? `Écouter : ${ex.fr}` : undefined}
+                            className="block w-full border-l-2 border-line pl-3 text-left active:opacity-60"
                           >
                             <p className="font-serif">{ex.text}</p>
                             {(ex.roman ?? romanOf(ex.text)) && (
@@ -173,13 +180,16 @@ export function Lexicon({
                                 {ex.roman ?? romanOf(ex.text)}
                               </p>
                             )}
-                            <p className="mt-0.5 text-sm text-muted">{ex.fr}</p>
-                          </div>
+                            <p className="mt-0.5 text-sm text-muted">
+                              {ex.fr}
+                              {audible && <span aria-hidden> 🔊</span>}
+                            </p>
+                          </button>
                         ))}
                         <div className="flex items-center gap-3">
                           {audible && (
                             <SpeakButton
-                              onClick={() => speak(lex.term, course.voice)}
+                              onClick={() => say(lex.term)}
                             />
                           )}
                           <span className="text-xs text-muted">
