@@ -38,7 +38,8 @@ synchronisation.
   commune où l'on voit les séries de jours de chacun.
 
 > L'outil de recherche d'appartement qui a vécu ici sous `/appart/` a
-> désormais son propre dépôt. Ses tables (`public.appart_*`) restent dans
+> désormais son propre dépôt :
+> [tibaaault/Moving-In](https://github.com/tibaaault/Moving-In). Ses tables (`public.appart_*`) restent dans
 > le même projet Supabase : ne pas les supprimer.
 
 ## Ce qu'il faut faire une seule fois
