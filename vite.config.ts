@@ -1,5 +1,4 @@
 import { execSync } from 'node:child_process'
-import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -25,14 +24,4 @@ export default defineConfig({
   base: process.env.VITE_BASE ?? '/',
   define: { __APP_VERSION__: JSON.stringify(buildVersion()) },
   plugins: [react(), tailwindcss()],
-  build: {
-    rollupOptions: {
-      // Deux pages : Lang à la racine, l'outil de recherche d'appartement
-      // sous /appart/. Elles partagent le style et le projet Supabase.
-      input: {
-        main: resolve(import.meta.dirname, 'index.html'),
-        appart: resolve(import.meta.dirname, 'appart/index.html'),
-      },
-    },
-  },
 })

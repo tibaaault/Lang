@@ -37,29 +37,9 @@ synchronisation.
 - **Plusieurs comptes**, chacun avec sa progression privée et une page
   commune où l'on voit les séries de jours de chacun.
 
-## Notre appart (`/appart/`)
-
-Une seconde page, servie sur `https://<compte>.github.io/<dépôt>/appart/`,
-pour chercher un appartement à deux. Mêmes comptes que Lang, même projet
-Supabase, tables séparées (`public.appart_*`, voir
-[`supabase/appart.sql`](supabase/appart.sql), déjà appliqué).
-
-- **Annonces** : on colle le texte d'une annonce, la fiche se remplit
-  (loyer, charges, surface, pièces, DPE, parking, balcon, honoraires…).
-  Statut de suivi, date de visite, checklist de visite partagée.
-- **Score sur 100** : prix, trajets jusqu'aux deux lieux de travail, avis
-  de chacun après la visite, atouts. Poids réglables.
-- **Alertes** : critères éliminatoires (meublé, pas de chambre séparée, pas
-  de parking, hors budget, DPE G), encadrement des loyers à Lille, plafond
-  des honoraires, dépôt de garantie illégal.
-- **Comparer** côte à côte, **Budget** (règle du tiers, partage 50/50 ou au
-  prorata, coût d'entrée), **Dossier** locataire et rétroplanning du
-  déménagement, lettre de présentation.
-- On rejoint l'espace commun avec un **code d'invitation** ; les politiques
-  RLS réservent toutes les données aux membres du foyer.
-
-Le code est dans [`src/appart/`](src/appart/) ; les calculs et la lecture
-d'annonce sont testés dans `src/appart/__tests__/`.
+> L'outil de recherche d'appartement qui a vécu ici sous `/appart/` a
+> désormais son propre dépôt. Ses tables (`public.appart_*`) restent dans
+> le même projet Supabase : ne pas les supprimer.
 
 ## Ce qu'il faut faire une seule fois
 
